@@ -1,0 +1,11 @@
+<resources>
+    <color name="cream">#F8F5F1</color>
+    <color name="navy">#2E436B</color>
+    <color name="beige">#F0EDE6</color>
+    <color name="gold">#FFD700</color>
+    <color name="orange">#FF4500</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_primary">#202633</color>
+    <color name="text_secondary">#667085</color>
+    <color name="shortcut_background">#F8F5F1</color>
+</resources>

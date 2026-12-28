@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.Sanctuary2027" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/navy</item>
+        <item name="colorSecondary">@color/beige</item>
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.Sanctuary2027.Splash" parent="Theme.Sanctuary2027">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

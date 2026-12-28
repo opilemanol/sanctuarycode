@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/todayFragment">
+    <fragment android:id="@+id/todayFragment" android:name="app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.ui.TodayFragment" android:label="@string/today"/>
+    <fragment android:id="@+id/calendarFragment" android:name="app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.ui.CalendarFragment" android:label="@string/calendar"/>
+    <fragment android:id="@+id/jottingFragment" android:name="app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.ui.JottingFragment" android:label="@string/jotting"/>
+    <fragment android:id="@+id/quizFragment" android:name="app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.ui.QuizFragment" android:label="@string/quiz"/>
+</navigation>
