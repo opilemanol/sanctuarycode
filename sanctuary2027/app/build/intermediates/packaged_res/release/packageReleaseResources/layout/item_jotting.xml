@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/gradient_border" android:padding="14dp" android:layout_marginBottom="8dp">
+    <TextView android:id="@+id/jottingItemTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" android:textColor="@color/navy"/>
+    <TextView android:id="@+id/jottingItemContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:maxLines="3"/>
+</LinearLayout>

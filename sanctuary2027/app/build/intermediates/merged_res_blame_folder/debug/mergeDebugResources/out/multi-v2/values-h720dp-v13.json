@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-64:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "/home/codespace/.gradle/caches/9.8.2/transforms/299be7dd746087cc52f05e2a39171479/transformed/appcompat-1.7.0/res/values-h720dp-v13/values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}

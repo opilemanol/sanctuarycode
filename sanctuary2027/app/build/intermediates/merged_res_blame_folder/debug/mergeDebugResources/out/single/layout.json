@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-65:/layout/activity_splash.xml",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-65:/layout/item_jotting.xml",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/item_jotting.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-65:/layout/fragment_quiz.xml",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/fragment_quiz.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-65:/layout/activity_main.xml",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/activity_main.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-65:/layout/widget_devotional.xml",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/widget_devotional.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-65:/layout/fragment_today.xml",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/fragment_today.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-65:/layout/fragment_calendar.xml",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-65:/layout/fragment_jotting.xml",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/fragment_jotting.xml"
+    }
+]

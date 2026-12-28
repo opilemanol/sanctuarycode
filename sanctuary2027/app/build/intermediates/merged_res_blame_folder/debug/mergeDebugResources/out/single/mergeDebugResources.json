@@ -1,0 +1,134 @@
+[
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/layout_fragment_calendar.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-hdpi_splash.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-hdpi/splash.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-xxxhdpi_splash.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-xxxhdpi/splash.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-hdpi_ic_notification_icon.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-hdpi/ic_notification_icon.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/layout_activity_main.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/activity_main.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-mdpi_splash.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-mdpi/splash.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/xml_file_paths.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/xml/file_paths.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable_gradient_border.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable/gradient_border.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/layout_fragment_quiz.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/fragment_quiz.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-xxhdpi_ic_notification_icon.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-xxhdpi/ic_notification_icon.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-mdpi_ic_notification_icon.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-mdpi/ic_notification_icon.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/xml_devotional_widget_info.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/xml/devotional_widget_info.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/layout_fragment_today.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/fragment_today.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/menu_bottom_nav_menu.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-xxhdpi_splash.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-xxhdpi/splash.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/layout_item_jotting.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/item_jotting.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-xxxhdpi_ic_notification_icon.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-xxxhdpi/ic_notification_icon.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/xml_filepaths.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/xml/filepaths.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-xhdpi_splash.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-xhdpi/splash.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/xml_shortcuts.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/xml/shortcuts.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable_ic_sanctuary_launcher.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable/ic_sanctuary_launcher.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-xhdpi_ic_notification_icon.png.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-xhdpi/ic_notification_icon.png"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/navigation_nav_graph.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/raw_web_app_manifest.json.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/raw/web_app_manifest.json"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/layout_widget_devotional.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/widget_devotional.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/layout_fragment_jotting.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/fragment_jotting.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/drawable-anydpi_shortcut_legacy_background.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/drawable-anydpi/shortcut_legacy_background.xml"
+    },
+    {
+        "merged": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-debug-66:/layout_activity_splash.xml.flat",
+        "source": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-main-68:/layout/activity_splash.xml"
+    }
+]

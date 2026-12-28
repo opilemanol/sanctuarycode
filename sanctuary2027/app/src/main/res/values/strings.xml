@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Sanctuary Devotional</string>
+    <string name="launcherName">Sanctuary Devotional</string>
+    <string name="today">Today</string>
+    <string name="calendar">Calendar</string>
+    <string name="jotting">Jottings</string>
+    <string name="quiz">Bible Quiz</string>
+    <string name="mark_read">Mark as read</string>
+    <string name="bookmark">Bookmark</string>
+    <string name="share">Share</string>
+    <string name="listen">Listen</string>
+    <string name="widget_description">Today scripture and memory verse</string>
+</resources>
