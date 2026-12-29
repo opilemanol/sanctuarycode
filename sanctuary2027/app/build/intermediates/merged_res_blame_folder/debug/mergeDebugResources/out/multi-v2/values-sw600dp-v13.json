@@ -4,7 +4,7 @@
             "outputFile": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-64:/values-sw600dp-v13/values-sw600dp-v13.xml",
             "map": [
                 {
-                    "source": "/home/codespace/.gradle/caches/9.8.2/transforms/299be7dd746087cc52f05e2a39171479/transformed/appcompat-1.7.0/res/values-sw600dp-v13/values-sw600dp-v13.xml",
+                    "source": "/home/codespace/.gradle/caches/8.11.1/transforms/7cb443b692424637e6e974abd4a8d05c/transformed/appcompat-1.7.0/res/values-sw600dp-v13/values-sw600dp-v13.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -14,7 +14,7 @@
                     }
                 },
                 {
-                    "source": "/home/codespace/.gradle/caches/9.8.2/transforms/09f5531723bde23715bfe3739ecbd124/transformed/material-1.12.0/res/values-sw600dp-v13/values-sw600dp-v13.xml",
+                    "source": "/home/codespace/.gradle/caches/8.11.1/transforms/4569d489e2505edbd796e1caf59d56b2/transformed/material-1.12.0/res/values-sw600dp-v13/values-sw600dp-v13.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,10,11,12,13,14",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",

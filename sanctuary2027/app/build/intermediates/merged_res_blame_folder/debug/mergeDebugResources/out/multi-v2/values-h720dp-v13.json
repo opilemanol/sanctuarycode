@@ -4,7 +4,7 @@
             "outputFile": "app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.app-mergeDebugResources-64:/values-h720dp-v13/values-h720dp-v13.xml",
             "map": [
                 {
-                    "source": "/home/codespace/.gradle/caches/9.8.2/transforms/299be7dd746087cc52f05e2a39171479/transformed/appcompat-1.7.0/res/values-h720dp-v13/values-h720dp-v13.xml",
+                    "source": "/home/codespace/.gradle/caches/8.11.1/transforms/7cb443b692424637e6e974abd4a8d05c/transformed/appcompat-1.7.0/res/values-h720dp-v13/values-h720dp-v13.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
