@@ -36,16 +36,27 @@ import com.google.android.gms.ads.rewarded.RewardedAd
 import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback
 import com.google.android.material.button.MaterialButton
 import com.google.gson.Gson
+import com.google.gson.JsonParser
 import java.io.IOException
 
 data class QuizCatalog(val categories: List<QuizCategory>)
 data class QuizCategory(val book: String, val questions: List<QuizQuestion>)
 data class QuizQuestion(
-    val question: String,
+    val id: String? = null,
+    val question: String? = null,
+    val questionText: String? = null,
     val options: List<String>,
-    val correct_index: Int,
-    val explanation: String
-)
+    val correct_index: Int? = null,
+    val correctAnswerIndex: Int? = null,
+    val explanation: String,
+    val verseReference: String? = null
+) {
+    val displayQuestion: String
+        get() = questionText ?: question ?: ""
+
+    val correctIndex: Int
+        get() = correctAnswerIndex ?: correct_index ?: -1
+}
 
 class QuizFragment : Fragment() {
     private var binding: FragmentQuizBinding? = null
@@ -81,7 +92,18 @@ class QuizFragment : Fragment() {
         binding = b
         preferences = AppPreferences(requireContext())
         val json = requireContext().assets.open("bible_quiz_topics.json").bufferedReader().use { it.readText() }
-        categories = Gson().fromJson(json, QuizCatalog::class.java).categories
+        val gson = Gson()
+        val root = JsonParser.parseString(json)
+        categories = if (root.isJsonArray) {
+            listOf(
+                QuizCategory(
+                    book = "Bible Quiz",
+                    questions = gson.fromJson(root, Array<QuizQuestion>::class.java).toList()
+                )
+            )
+        } else {
+            gson.fromJson(json, QuizCatalog::class.java).categories
+        }
         b.bookSpinner.adapter = android.widget.ArrayAdapter(
             requireContext(),
             android.R.layout.simple_spinner_dropdown_item,
@@ -141,7 +163,7 @@ class QuizFragment : Fragment() {
         b.quizProgress.max = roundQuestions.size
         b.quizProgress.progress = questionIndex + 1
         b.quizProgressText.text = "QUESTION ${questionIndex + 1} OF ${roundQuestions.size}"
-        b.quizQuestion.text = question.question
+        b.quizQuestion.text = question.displayQuestion
         b.quizFeedback.text = ""
         b.quizOptions.removeAllViews()
         b.nextButton.visibility = View.GONE
@@ -157,33 +179,40 @@ class QuizFragment : Fragment() {
                 this.text = text
                 isAllCaps = false
                 gravity = Gravity.START or Gravity.CENTER_VERTICAL
-                textSize = 16f
-                cornerRadius = dp(16)
+                textSize = 14f
+                cornerRadius = dp(12)
                 insetTop = 0
                 insetBottom = 0
                 backgroundTintList = ColorStateList.valueOf(Color.WHITE)
                 strokeColor = ColorStateList.valueOf(0xFFE0D9CC.toInt())
                 strokeWidth = dp(1)
                 setTextColor(0xFF2E436B.toInt())
-                tag = answerIndex == question.correct_index
-                setOnClickListener { selectAnswer(answerIndex) }
+                tag = answerIndex == question.correctIndex
+                setOnClickListener { selectAnswer(answerIndex, this) }
             }
             b.quizOptions.addView(
                 option,
                 LinearLayout.LayoutParams(
                     ViewGroup.LayoutParams.MATCH_PARENT,
-                    dp(58)
-                ).apply { bottomMargin = dp(8) }
+                    dp(48)
+                ).apply { bottomMargin = dp(4) }
             )
         }
     }
 
-    private fun selectAnswer(answerIndex: Int) {
+    private fun selectAnswer(answerIndex: Int, selectedOption: MaterialButton) {
         if (answered) return
         answered = true
         val b = binding ?: return
         val question = roundQuestions[questionIndex]
-        val correct = answerIndex == question.correct_index
+        val correct = answerIndex == question.correctIndex
+        selectedOption.apply {
+            isSelected = true
+            backgroundTintList =
+                ColorStateList.valueOf(requireContext().getColor(R.color.quiz_option_selected))
+            strokeColor = ColorStateList.valueOf(requireContext().getColor(R.color.navy))
+            strokeWidth = dp(2)
+        }
         selectedAnswers = selectedAnswers.toMutableList().also { it[questionIndex] = answerIndex }
         questionTimesMs = questionTimesMs.toMutableList().also {
             it[questionIndex] = SystemClock.elapsedRealtime() - questionStartedAt
@@ -246,8 +275,8 @@ class QuizFragment : Fragment() {
         val corrections = roundQuestions.mapIndexed { index, question ->
             val selected = selectedAnswers.getOrNull(index)?.let { question.options.getOrNull(it) }
                 ?: "No answer"
-            val correctAnswer = question.options.getOrNull(question.correct_index).orEmpty()
-            "${index + 1}. ${question.question}\n" +
+            val correctAnswer = question.options.getOrNull(question.correctIndex).orEmpty()
+            "${index + 1}. ${question.displayQuestion}\n" +
                 "Your answer: $selected\n" +
                 "Correct answer: $correctAnswer\n" +
                 "Time: ${formatDuration(questionTimesMs.getOrElse(index) { 0L })}\n" +
@@ -371,33 +400,34 @@ class QuizFragment : Fragment() {
         val adView = NativeAdView(context)
         val content = LinearLayout(context).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(dp(16), dp(14), dp(16), dp(16))
+            setPadding(dp(10), dp(8), dp(10), dp(10))
             setBackgroundResource(R.drawable.gradient_border)
         }
         val adBadge = TextView(context).apply {
             text = "SPONSORED"
-            textSize = 11f
+            textSize = 10f
             setTextColor(0xFF667085.toInt())
         }
         val mediaView = MediaView(context)
         val headline = TextView(context).apply {
-            textSize = 18f
+            textSize = 15f
             setTextColor(0xFF2E436B.toInt())
-            setPadding(0, dp(8), 0, dp(4))
+            setPadding(0, dp(6), 0, dp(3))
         }
         val body = TextView(context).apply {
-            textSize = 14f
+            textSize = 12f
             setTextColor(0xFF202633.toInt())
         }
         val callToAction = MaterialButton(context).apply {
             isAllCaps = false
-            cornerRadius = dp(14)
+            textSize = 12f
+            cornerRadius = dp(10)
         }
         content.addView(adBadge)
         content.addView(
             mediaView,
-            LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(160)).apply {
-                topMargin = dp(8)
+            LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(110)).apply {
+                topMargin = dp(6)
             }
         )
         content.addView(headline)
@@ -406,8 +436,8 @@ class QuizFragment : Fragment() {
             callToAction,
             LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
-                dp(48)
-            ).apply { topMargin = dp(10) }
+                dp(44)
+            ).apply { topMargin = dp(8) }
         )
         adView.addView(
             content,
