@@ -1,6 +1,7 @@
 <resources>
     <color name="cream">#F8F5F1</color>
     <color name="navy">#2E436B</color>
+    <color name="quiz_option_selected">#E7EDF6</color>
     <color name="beige">#F0EDE6</color>
     <color name="gold">#FFD700</color>
     <color name="orange">#FF4500</color>

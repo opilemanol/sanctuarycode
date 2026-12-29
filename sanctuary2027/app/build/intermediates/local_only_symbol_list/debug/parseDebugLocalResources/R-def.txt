@@ -5,6 +5,7 @@ color cream
 color gold
 color navy
 color orange
+color quiz_option_selected
 color shortcut_background
 color text_primary
 color text_secondary

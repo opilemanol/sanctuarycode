@@ -9,6 +9,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.ads.SanctuaryAds
 import app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.data.AppPreferences
 import app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.data.Jotting
 import app.hosted.us_central1.studio__studio_1812582796_d4d3d.twa.databinding.FragmentJottingBinding
@@ -55,8 +56,14 @@ class JottingFragment : Fragment() {
         }
         binding.shareJotting.setOnClickListener {
             val text = "${binding.jottingTitle.text}\n${binding.jottingContent.text}\n\nShared via Sanctuary Devotional"
-            val intent = Intent(Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(Intent.EXTRA_TEXT, text) }
-            startActivity(Intent.createChooser(intent, "Share jotting"))
+            SanctuaryAds.showInterstitial(requireActivity()) {
+                if (!isAdded) return@showInterstitial
+                val intent = Intent(Intent.ACTION_SEND).apply {
+                    type = "text/plain"
+                    putExtra(Intent.EXTRA_TEXT, text)
+                }
+                startActivity(Intent.createChooser(intent, "Share jotting"))
+            }
         }
         return binding.root
     }
